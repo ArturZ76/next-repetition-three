@@ -1,8 +1,10 @@
 import React from 'react';
 
-export default function DashboardLayout({ children, userAnalitics, revenueMetrics, notifications }:
-    { children: React.ReactNode, userAnalitics: React.ReactNode, revenueMetrics: React.ReactNode, notifications: React.ReactNode }) {
-    return (
+export default function DashboardLayout({ children, userAnalitics, revenueMetrics, notifications, login }:
+    { children: React.ReactNode, userAnalitics: React.ReactNode, revenueMetrics: React.ReactNode, notifications: React.ReactNode, login: React.ReactNode }) {
+
+    const isLogin = false;
+    return isLogin ? (
 
         <div >
             <div>{children}</div>
@@ -15,5 +17,5 @@ export default function DashboardLayout({ children, userAnalitics, revenueMetric
             </div>
         </div>
 
-    )
+    ) : (login)
 }
